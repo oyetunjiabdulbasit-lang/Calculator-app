@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#131417">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Calculator">
+  <title>Calculator</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stage">
+    <div class="ring ring-top"></div>
+    <div class="ring ring-bottom"></div>
+
+    <div class="calculator dark" id="calculator">
+
+      <!-- Top bar -->
+      <div class="top-bar">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="8"></circle>
+            <path class="filled" d="M12 4a8 8 0 0 1 0 16z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn backspace" type="button" aria-label="Delete last digit">
+          <svg viewBox="0 0 24 24">
+            <path d="M21 5H9l-6 7 6 7h12z"></path>
+            <path d="M13 9.5l4 5M17 9.5l-4 5"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Display -->
+      <div class="display" aria-live="polite">
+        <div class="previous" id="previous"></div>
+        <div class="current" id="current">0</div>
+      </div>
+
+      <!-- Keys -->
+      <div class="keys" id="keys">
+        <button class="key gray clear" type="button">C</button>
+        <button class="key gray negate" type="button" aria-label="Plus or minus">+/-</button>
+        <button class="key gray percent" type="button" aria-label="Percent">%</button>
+        <button class="key orange operator" data-operator="/" type="button" aria-label="Divide">÷</button>
+
+        <button class="key number" data-number="7" type="button">7</button>
+        <button class="key number" data-number="8" type="button">8</button>
+        <button class="key number" data-number="9" type="button">9</button>
+        <button class="key orange operator" data-operator="*" type="button" aria-label="Multiply">×</button>
+
+        <button class="key number" data-number="4" type="button">4</button>
+        <button class="key number" data-number="5" type="button">5</button>
+        <button class="key number" data-number="6" type="button">6</button>
+        <button class="key orange operator" data-operator="-" type="button" aria-label="Subtract">−</button>
+
+        <button class="key number" data-number="1" type="button">1</button>
+        <button class="key number" data-number="2" type="button">2</button>
+        <button class="key number" data-number="3" type="button">3</button>
+        <button class="key orange operator" data-operator="+" type="button" aria-label="Add">+</button>
+
+        <button class="key number zero" data-number="0" type="button">0</button>
+        <button class="key decimal" type="button" aria-label="Decimal point">.</button>
+        <button class="key orange equals" type="button" aria-label="Equals">=</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
