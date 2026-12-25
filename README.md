@@ -4,7 +4,7 @@ A clean, responsive calculator built with plain **HTML, CSS and JavaScript**. It
 
 ![Calculator screenshot](icons/calculator-images/calculator-DarkMode.png) 
 
-![Calculator screenshot](icons/calculator-images/calculator-LightMode.png)
+![Calculator screenshot](icons/calculator-images/calculator-lightMode.png)
 
 
 ## Features
