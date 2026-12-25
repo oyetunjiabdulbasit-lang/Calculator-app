@@ -2,7 +2,7 @@
 
 A clean, responsive calculator built with plain **HTML, CSS and JavaScript**. It has a dark and a light theme, works with touch and keyboard, and can be installed on a phone like a normal app , even offline.
 
-![Calculator screenshot](icons\calculator-images\calculator-DarkMode.png) 
+![Calculator screenshot](icons/calculator-images/calculator-DarkMode.png) 
 
 ![Calculator screenshot](icons\calculator-images\calculator-LightMode.png)
 
